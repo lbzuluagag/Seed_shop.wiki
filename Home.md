@@ -1,14 +1,14 @@
 
 
-##¿Qué es Seed_shop?
+**¿Qué es Seed_shop?**
 
 Seed_shop es una plataformas de ventas en línea para semillas de pasto de ganado.
 
-##¿Qué tiene de especial?
+**¿Qué tiene de especial?**
 
 La página otorgará recomendaciones a los clientes según la ubicación de la finca teniendo en cuenta factores climáticos y compras de las personas del sector.
 
-##Integrantes
+**Integrantes**
 
 - Juan Pablo Giraldo
 - Andres Felipe Jaramillo
